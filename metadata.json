@@ -1,0 +1,6 @@
+{
+  "name": "Hyehwa Eats",
+  "description": "대학로와 정화예술대학교 학생들을 위한 엄선된 맛집 가이드 및 호호식당 실시간 예약 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
